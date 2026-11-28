@@ -1,7 +1,24 @@
 {
   "rewrites": [
-    { "source": "/migrasjonskart", "destination": "https://johannes-code.github.io/migrasjonskart/" },
-    { "source": "/migrasjonskart/", "destination": "https://johannes-code.github.io/migrasjonskart/" },
-    { "source": "/migrasjonskart/:path+", "destination": "https://johannes-code.github.io/migrasjonskart/:path*" }
+    {
+      "source": "/personvern",
+      "destination": "/personvern.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/personvern.html"
+    },
+    {
+      "source": "/migrasjonskart",
+      "destination": "https://johannes-code.github.io/migrasjonskart/"
+    },
+    {
+      "source": "/migrasjonskart/",
+      "destination": "https://johannes-code.github.io/migrasjonskart/"
+    },
+    {
+      "source": "/migrasjonskart/:path+",
+      "destination": "https://johannes-code.github.io/migrasjonskart/:path*"
+    }
   ]
 }
